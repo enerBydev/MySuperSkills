@@ -1,0 +1,20 @@
+[submodule "dotnet-super-skill"]
+	path = dotnet-super-skill
+	url = https://github.com/enerBydev/dotnet-Super-Skills.git
+	branch = develop
+[submodule "latex-super-skill"]
+	path = latex-super-skill
+	url = https://github.com/enerBydev/latex-Super-Skills.git
+	branch = develop
+[submodule "nix-super-skill"]
+	path = nix-super-skill
+	url = https://github.com/enerBydev/nix-super-skill.git
+	branch = develop
+[submodule "rust-super-skill"]
+	path = rust-super-skill
+	url = https://github.com/enerBydev/Rust-Super-Skills.git
+	branch = develop
+[submodule "universal-ci-cd"]
+	path = universal-ci-cd
+	url = https://github.com/enerBydev/universal-ci-cd.git
+	branch = main

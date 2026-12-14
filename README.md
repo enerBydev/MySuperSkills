@@ -12,6 +12,7 @@ y aquí reunidas como **git submodules**.
 | `dotnet-super-skill` | Skills .NET universales: 18 skills (C#, ASP.NET Core, Blazor, EF Core, MAUI, Aspire, testing, cloud…) con pipeline de verificación ejecutable | [dotnet-Super-Skills](https://github.com/enerBydev/dotnet-Super-Skills) |
 | `latex-super-skill` | Super Skill LaTeX: router + 6 skills de dominio, KB local-first con índice FTS5, CLI `latexkb`, servidor MCP y CI | [latex-Super-Skills](https://github.com/enerBydev/latex-Super-Skills) |
 | `nix-super-skill` | Pipeline activo de conocimiento Nix: flakes, NixOS, Home Manager, nixpkgs; tooling MCP (`nix.*`) para agentes | [nix-super-skill](https://github.com/enerBydev/nix-super-skill) |
+| `Nuxt-Super-Skills` | Ecosistema Nuxt fullstack para agentes: arquitectura y gobierno M0 integrados; conocimiento determinista, CLI y MCP en desarrollo | [Nuxt-Super-Skills](https://github.com/enerBydev/Nuxt-Super-Skills) |
 | `rust-super-skill` | Base de conocimiento Rust fullstack: router + 6 skills de dominio, CLI `ruststack`, conocimiento generado desde fuentes canónicas con procedencia y hash | [Rust-Super-Skills](https://github.com/enerBydev/Rust-Super-Skills) |
 | `universal-ci-cd` | Sistema universal de CI/CD: workflows reutilizables de GitHub Actions, políticas de repo y adapters por ecosistema (fase de diseño/documentación) | [universal-ci-cd](https://github.com/enerBydev/universal-ci-cd) |
 

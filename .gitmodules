@@ -18,3 +18,7 @@
 	path = universal-ci-cd
 	url = https://github.com/enerBydev/universal-ci-cd.git
 	branch = main
+[submodule "Nuxt-Super-Skills"]
+	path = Nuxt-Super-Skills
+	url = https://github.com/enerBydev/Nuxt-Super-Skills.git
+	branch = develop
